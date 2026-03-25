@@ -12,14 +12,14 @@ Data Types:
 - promotion_id: float64
 - discount_amount: float64
 
-Inconsistencies and Anomalies:
+Inconsistencies:
 - Invalid Dates: 0
-- Negative Values: 0
+- Neg Values: 0
 - Invalid IDs: 3
-- Unexpected Values: 0
-- Formatting Issues: 0
+- Unexpected: 0
+- Format Issues: 0
+------------------------------
 
---------------------------------------------------
 ### File: products.csv
 Data Types:
 - product_id: float64
@@ -32,14 +32,14 @@ Data Types:
 - active: object
 - introduced_date: object
 
-Inconsistencies and Anomalies:
-- Invalid Dates: 10
-- Negative Values: 2
+Inconsistencies:
+- Invalid Dates: 27
+- Neg Values: 2
 - Invalid IDs: 0
-- Unexpected Values: 10
-- Formatting Issues: 23
+- Unexpected: 26
+- Format Issues: 23
+------------------------------
 
---------------------------------------------------
 ### File: customers.csv
 Data Types:
 - customer_id: int64
@@ -59,11 +59,10 @@ Data Types:
 - preferred_category: object
 - churned: object
 
-Inconsistencies and Anomalies:
-- Invalid Dates: 669
-- Negative Values: 0
+Inconsistencies:
+- Invalid Dates: 706
+- Neg Values: 0
 - Invalid IDs: 0
-- Unexpected Values: 3
-- Formatting Issues: 442
-
---------------------------------------------------
+- Unexpected: 72
+- Format Issues: 419
+------------------------------
